@@ -1,5 +1,7 @@
 # Kollefranz's Scoop Bucket
 
+[![Tests](https://github.com/Kollefranz/scoop-repo/actions/workflows/ci.yml/badge.svg)](https://github.com/Kollefranz/scoop-repo/actions/workflows/ci.yml) [![Excavator](https://github.com/Kollefranz/scoop-repo/actions/workflows/autoupdate.yml/badge.svg)](https://github.com/Kollefranz/scoop-repo/actions/workflows/autoupdate.yml)
+
 A custom [Scoop](https://scoop.sh) bucket containing useful tools and applications.
 
 ## Getting Started
