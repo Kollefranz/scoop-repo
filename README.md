@@ -8,3 +8,19 @@ To add this bucket to your Scoop configuration, run the following command:
 
 ```powershell
 scoop bucket add kollefranz https://github.com/Kollefranz/scoop-repo
+```
+
+Then install an app:
+
+```powershell
+scoop install kollefranz/passenger-ide
+```
+
+## Apps
+
+| Name | Description |
+| --- | --- |
+| `Exiled-Exchange-2` | [Price-checking overlay for Path of Exile 2](https://github.com/Kvan7/Exiled-Exchange-2) |
+| `passenger-ide` | [Free, open source C# and .NET IDE](https://passenger-ide.net/) |
+
+Versions are checked every 4 hours by the Excavator workflow.
