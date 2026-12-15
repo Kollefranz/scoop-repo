@@ -1,0 +1,42 @@
+{
+    "version": "0.5.5",
+    "description": "Free, open source C# and .NET IDE",
+    "homepage": "https://passenger-ide.net/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.5/Passenger-windows-x64-portable.zip",
+            "hash": "acb0c99b1c585a2fa5b85cc4c69df1dc3495f5b941893eb2ec44d70f8f404a16"
+        },
+        "arm64": {
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.5/Passenger-windows-arm64-portable.zip",
+            "hash": "84b0d3deaced1f6861711854033911e61f2963cc7e57da6c81f55872b6b34225"
+        }
+    },
+    "extract_dir": "Passenger",
+    "post_install": "Set-Content \"$dir\\package-manager\" @('Scoop', 'scoop update passenger-ide') -Encoding ASCII",
+    "bin": "bin\\passenger-ide.exe",
+    "shortcuts": [
+        [
+            "Passenger.exe",
+            "Passenger"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Zaneris/passenger"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-x64-portable.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/Zaneris/passenger/releases/download/v$version/Passenger-windows-arm64-portable.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    },
+    "notes": "Needs a .NET SDK (8 or later) for the projects you open. Settings live outside the Scoop folder, so updating or uninstalling keeps them."
+}
