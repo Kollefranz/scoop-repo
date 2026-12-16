@@ -1,16 +1,16 @@
 {
-    "version": "0.5.6",
+    "version": "0.5.7",
     "description": "Free, open source C# and .NET IDE",
     "homepage": "https://passenger-ide.net/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.6/Passenger-windows-x64-portable.zip",
-            "hash": "c44b9a85ee7ba34ce96d236ec7ec6dec1bac58c95a57d6f524dbe1a1be93b864"
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-windows-x64-portable.zip",
+            "hash": "5c3d5a0731c4274ffc8220aab432409c628782bbeb1e345b44878ba673b740d5"
         },
         "arm64": {
-            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.6/Passenger-windows-arm64-portable.zip",
-            "hash": "2edbc2fc19b6e980012b04ee5761d27ceb5856f2ed5b3b2e6f66cd736927ffda"
+            "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.7/Passenger-windows-arm64-portable.zip",
+            "hash": "a477723f591d0297d36141675236f47326ac83682f6386d28b9b933cb821e525"
         }
     },
     "extract_dir": "Passenger",
