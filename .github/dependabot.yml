@@ -1,0 +1,13 @@
+# The workflows pin actions by commit SHA; this keeps those pins (and their version comments) current.
+# Nobody reviews these PRs: a version must be public for 30 days first, so a bad or hijacked
+# publish is usually pulled before it gets here, and ci.yml merges the PR once the tests pass.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 30
+    commit-message:
+      prefix: ci(deps)
