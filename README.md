@@ -25,4 +25,4 @@ scoop install kollefranz/passenger-ide
 | `Exiled-Exchange-2` | [Price-checking overlay for Path of Exile 2](https://github.com/Kvan7/Exiled-Exchange-2) |
 | `passenger-ide` | [Free, open source C# and .NET IDE](https://passenger-ide.net/) |
 
-Versions are checked every 4 hours by the Excavator workflow.
+Versions are checked every 4 hours by the Excavator workflow. A new release is only picked up once it has been public for 3 days, so a broken or malicious upstream release has time to be noticed and pulled before it reaches you; each app's `checkver` script holds that rule. Hashes are fixed in the manifests, so a release file swapped out after the fact fails to install.
