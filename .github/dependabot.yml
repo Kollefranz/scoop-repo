@@ -1,6 +1,6 @@
 # The workflows pin actions by commit SHA; this keeps those pins (and their version comments) current.
-# A version must be public for 7 days (30 for a major) first, so a bad publish is usually pulled
-# before it gets here. ci.yml merges the PR once the tests pass.
+# Nobody reviews these PRs: a version must be public for 30 days first, so a bad or hijacked
+# publish is usually pulled before it gets here, and ci.yml merges the PR once the tests pass.
 version: 2
 updates:
   - package-ecosystem: github-actions
@@ -8,7 +8,6 @@ updates:
     schedule:
       interval: monthly
     cooldown:
-      default-days: 7
-      semver-major-days: 30
+      default-days: 30
     commit-message:
       prefix: ci(deps)

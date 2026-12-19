@@ -24,11 +24,11 @@
     ],
     "checkver": {
         "script": [
-            "# Newest stable release that has been public for 3 days, so a bad or malicious publish has time to be noticed and pulled first.",
+            "# Newest stable release that has been public for 7 days, so a bad or malicious publish has time to be noticed and pulled first.",
             "$headers = @{ 'User-Agent' = 'Scoop' }",
             "if ($token = Get-GitHubToken) { $headers.Authorization = \"Bearer $token\" }",
             "$releases = Invoke-RestMethod 'https://api.github.com/repos/Zaneris/passenger/releases?per_page=30' -Headers $headers",
-            "$cutoff = [DateTime]::UtcNow.AddDays(-3)",
+            "$cutoff = [DateTime]::UtcNow.AddDays(-7)",
             "$tag = ($releases | Where-Object { -not $_.draft -and -not $_.prerelease -and ([DateTime]$_.published_at).ToUniversalTime() -lt $cutoff } | Select-Object -First 1).tag_name",
             "$picked = \"$tag\" -replace '^[vV]', ''",
             "# Never older than the version already here: checkver -u would downgrade to it.",
